@@ -1,0 +1,130 @@
+*{
+    box-sizing: border-box;
+}
+/* Hace que el ancho y el alto que le pongas a cualquier elemento incluyan su padding y su border, en lugar de sumarlos por fuera (que es el comportamiento por defecto, content-box) */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 24px;
+}
+/* Sirve para poner fondo en la pagina, tambien se pone el tipo de letra que se usara por toda la pagina. */
+
+.tarjeta {
+    max-width: 480px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
+}
+/* Es la caja blanca del centro, sirve para ponerle color, bordes y tamaño a esta. */
+
+h1 {
+    margin-top: 0;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* Pone los campos uno debajo del otro con separación */
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+/* Es para el relleno interior, borde fino y agregar esquinas redondeadas. */
+
+.botones{
+    display: flex;
+    gap: 8px;
+}
+/* Pone Guardar y Cancelar lado a lado, es para aliniarlos. */
+
+button{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2e86de;
+    color: white;
+    font-size: 14px;
+    cursor: pointer
+}
+/* Es para ponerle diseño a boton como fondo azul, texto blanco, sin borde y con el cursor de mano */
+
+button:hover{
+    opacity: 0.85;
+}
+
+.secundario{
+    background: #888;
+}
+/* Le agrega fondo gris para el botón Cancelar */
+
+.eliminar{
+    background: #e74c3c;;
+}
+/* Le agrega un boton rojo al boton cancelar. */
+
+
+/* Estilos para la sección de tareas */
+.tareas {
+    margin-top: 28px;
+}
+
+.tareas h2 {
+    margin-bottom: 12px;
+}
+
+#formulario-tarea {
+    flex-direction: row;
+}
+
+#nombre-tarea {
+    flex: 1;
+    min-width: 0;
+}
+
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.hecha {
+    text-decoration: line-through;
+    color: #777;
+}
+/* Hasta aqui llegan los estilos de la seccion tarea */
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0; 
+}
+/* Quita las viñetas y alinea el texto con sus botones a la derecha */
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+li span {
+    flex: 1;
+}
+/* Es para que el texo ocupe todo el espacio libre. */
+
+#vacio {
+    color: #777;
+}
+/* Texto gris para el mensaje de lista vacía */
